@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Aroma | Cafetería Artesanal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor barra-nav">
+      <a href="#inicio" class="marca">Café Aroma</a>
+      <nav aria-label="Navegación principal">
+        <ul class="menu-nav">
+          <li><a href="#menu">Menú</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+          <li><a href="#pedido">Pedidos</a></li>
+          <li><a href="#acceso">Acceso</a></li>
+          <li><a href="#contacto" class="btn-contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="contenedor hero-contenido">
+        <h1>Café de especialidad recién molido en el centro</h1>
+        <p>Tostado artesanal, pan dulce del día y un espacio cómodo para trabajar o charlar.</p>
+        <div class="hero-acciones">
+          <a href="#pedido" class="btn-primario">Hacer un pedido</a>
+          <a href="#contacto" class="btn-secundario">Contactar ahora</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="seccion contenedor">
+      <h2>Nuestro menú</h2>
+      <p class="subtitulo">Preparaciones calientes y frías elaboradas al momento.</p>
+      <div class="grid-menu">
+        <article class="tarjeta">
+          <img src="img/espresso.jpg" alt="Taza de espresso artesanal sobre mesa de madera" />
+          <div class="tarjeta-cuerpo">
+            <h3>Espresso Doble</h3>
+            <p>Notas a chocolate amargo y avellana tostada.</p>
+            <span class="precio">$45.00 MXN</span>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <img src="img/capuchino.jpg" alt="Capuchino con arte latte en taza de cerámica" />
+          <div class="tarjeta-cuerpo">
+            <h3>Capuchino Clásico</h3>
+            <p>Espresso balanceado con leche vaporizada y espuma cremosa.</p>
+            <span class="precio">$58.00 MXN</span>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <img src="img/coldbrew.jpg" alt="Bebida fría de café cold brew con hielo" />
+          <div class="tarjeta-cuerpo">
+            <h3>Cold Brew Artesanal</h3>
+            <p>Extracción en frío de 18 horas, suave y refrescante.</p>
+            <span class="precio">$62.00 MXN</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="ubicacion" class="seccion fondo-suave">
+      <div class="contenedor ubicacion-grid">
+        <div>
+          <h2>Ubicación y horarios</h2>
+          <p><strong>Dirección:</strong> Av. Morelos #124, Zona Centro.</p>
+          <p><strong>Horario:</strong> Lunes a domingo de 7:30 a 21:30 hrs.</p>
+          <a href="#contacto" class="btn-primario">Ir a contacto rápido</a>
+        </div>
+        <div class="mapa-box">
+          <img src="img/cafeteria-centro.jpg" alt="Fachada de Café Aroma en el centro de la ciudad" />
+        </div>
+      </div>
+    </section>
+
+    <section id="pedido" class="seccion contenedor">
+      <h2>Realiza tu pedido</h2>
+      <form action="panel.php" method="post" class="formulario">
+        <div class="campo">
+          <label for="producto">Bebida o producto</label>
+          <select id="producto" name="producto" required>
+            <option value="">Selecciona una opción</option>
+            <option value="Espresso Doble">Espresso Doble ($45.00)</option>
+            <option value="Capuchino Clásico">Capuchino Clásico ($58.00)</option>
+            <option value="Cold Brew Artesanal">Cold Brew Artesanal ($62.00)</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="cantidad">Cantidad</label>
+          <input id="cantidad" name="cantidad" type="number" min="1" max="20" value="1" required />
+        </div>
+
+        <div class="campo">
+          <label for="notas">Notas adicionales (opcional)</label>
+          <input id="notas" name="notas" type="text" placeholder="Ej. Sin azúcar, leche de almendra" />
+        </div>
+
+        <button type="submit" class="btn-primario">Enviar pedido</button>
+      </form>
+    </section>
+
+    <section id="acceso" class="seccion fondo-suave">
+      <div class="contenedor formularios-auth">
+        <form action="login.php" method="post" class="formulario">
+          <h2>Iniciar sesión</h2>
+          <div class="campo">
+            <label for="login_usuario">Usuario o correo</label>
+            <input id="login_usuario" name="usuario" type="text" required />
+          </div>
+          <div class="campo">
+            <label for="login_password">Contraseña</label>
+            <input id="login_password" name="password" type="password" required />
+          </div>
+          <button type="submit" class="btn-primario">Entrar</button>
+        </form>
+
+        <form action="registro.php" method="post" class="formulario">
+          <h2>Crear cuenta</h2>
+          <div class="campo">
+            <label for="reg_usuario">Usuario</label>
+            <input id="reg_usuario" name="usuario" type="text" required />
+          </div>
+          <div class="campo">
+            <label for="reg_correo">Correo electrónico</label>
+            <input id="reg_correo" name="correo" type="email" required />
+          </div>
+          <div class="campo">
+            <label for="reg_password">Contraseña</label>
+            <input id="reg_password" name="password" type="password" minlength="6" required />
+          </div>
+          <button type="submit" class="btn-secundario">Registrarse</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="pie-pagina">
+    <div class="contenedor pie-contenido">
+      <div>
+        <h2>Contacto rápido</h2>
+        <p>Teléfono: (777) 000-0000 · Correo: hola@cafearoma.mx</p>
+      </div>
+      <a href="#inicio" class="btn-contacto">Volver arriba</a>
+    </div>
+  </footer>
+</body>
+</html>
