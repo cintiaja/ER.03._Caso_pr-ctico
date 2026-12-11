@@ -1,10 +1,10 @@
 :root {
-  --cafe-oscuro: #2b1810;
-  --cafe-medio: #6f4e37;
-  --crema: #faf6f0;
-  --blanco: #ffffff;
+  --cafe-oscuro: #43322b;
+  --cafe-medio: #181512;
+  --crema: #a79f92;
+  --blanco: #f4ebeb;
   --texto: #1f1a17;
-  --borde: #d8cfc4;
+
 }
 
 * {
@@ -75,15 +75,13 @@ img {
 }
 
 .btn-contacto,
-.btn-primario,
-.btn-secundario {
+.btn-primario {
   display: inline-block;
   padding: 0.7rem 1.2rem;
   border-radius: 6px;
   text-decoration: none;
   font-weight: bold;
   cursor: pointer;
-  border: 2px solid var(--cafe-medio);
 }
 
 .btn-contacto,
@@ -159,7 +157,7 @@ img {
   display: inline-block;
   margin-top: 0.75rem;
   font-weight: bold;
-  color: var(--cafe-oscuro);
+  color: var(--texto);
 }
 
 .ubicacion-grid,
